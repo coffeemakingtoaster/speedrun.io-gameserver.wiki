@@ -17,10 +17,10 @@ To deploy the server without docker
     go run main.go
 
 ## Netcode
-For information on the netcode see the 
+For information on the netcode see the: 
 
- - [client package guide](Client Package)
- - [server package guide](Server Package)
+ - [Client package guide](Clientpackage)
+ - [Server package guide](Serverpackage)
 
 
 ## Projectstructure
