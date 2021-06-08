@@ -1,5 +1,7 @@
 
 # Documentation
+## Disclaimer
+The interfaces used in Objectstructures have changed...I will update the wiki soon.
 ## Quick overview
 This is the gameserver responsible for the realtime multiplayer of the [speedrun io game](https://gitlab.mi.hdm-stuttgart.de/speedrun.io/speedrun.io-game).
 It is written in golang and uses secure websockets (for closer information see [gorilla/websockets](https://github.com/gorilla/websocket)) . 
